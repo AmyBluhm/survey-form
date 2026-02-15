@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+   <header>
+     <h1 id="title">Encuesta</h1>
+     <p id="description">Gracias por utilizar nuestro servicio. Por favor, complete esta encuesta para ayudarnos a mejorar.</p>
+   </header>
+
+   <main>
+     <form id="survey-form">
+       <fieldset>
+         <legend>Información Personal</legend>
+         <label id ="name-label" for="full-name">Nombre (Obligatorio)</label>
+         <input id="name" type="text" name="name" required placeholder="ej. Elizabeth Adams" size="20"/>
+        <br>
+        <label id="email-label" for="email">Email (Obligatorio)</label>
+        <input id="email" type="email" name="email" required placeholder="email@correo.com" size="20"/>
+<br>
+        <label id="number-label" for="age">Edad (Opcional)</label>
+        <input id="number" name="age" type="number" min="3" max="99" placeholder="99"/>
+       </fieldset>
+
+       <fieldset>
+         <legend>¿Ha utilizado anteriormente los servicios de esta sede aduanera?</legend>
+         <input id="yes-option" type="radio" name="respuesta" value="yes"/>
+         <label for="yes-option">Sí</label>
+         <input id="no-option" type="radio" name="respuesta" value="no"/>
+         <label for="no-option">No</label>
+       </fieldset>
+
+       <fieldset>
+        <legend>¿Por qué eligió nuestro servicio?</legend>
+        <input type="checkbox" name="reason" id="rapidez" value="rapidez"/>
+        <label for="rapidez">Rapidez del servicio</label>
+
+        <input type="checkbox" name="reason" id="ubicacion" value="ubicacion"/>
+        <label for="ubicacion">Ubicación conveniente</label>
+
+        <input type="checkbox" name="reason"
+id="atencion" value="atencion"/>
+        <label for="atencion">Atención al cliente</label>
+
+        <input type="checkbox" name="reason"
+id="experiencia" value="experiencia"/>
+        <label for="experiencia">Experiencia previa positiva</label> 
+        </fieldset>      
+      
+      <fieldset>
+        <legend>Evalución de servicio</legend>
+
+        <label for="comparacion">En comparación con otras oficinas aduaneras, ¿cómo calificaría el servicio recibido en esta sede?</label>
+        <select name="comparacion" id="dropdown">
+          <option value="malo">Malo</option>
+          <option value="regular">Regular</option>
+          <option value="buena">Bueno</option>
+          <option value="muy-bueno">Muy bueno</option>
+        </select>  
+        <br>
+
+        <label for="recomendacion">¿Qué tan probable es que recomiende nuestro servicio aduanero?</label>
+        <select name="recomendacion" id="dropdown">
+          <option value="nada-probable">Nada probable</option>
+          <option value="poco-probable">Poco probable</option>
+          <option value="probable">Probable</option>
+          <option value="muy-probable">Muy probable</option>
+          </select>
+          </fieldset>
+
+         <label for="comments">Otros comentarios</label>
+         <textarea cols="40" rows="5" name="comments" id="comments"></textarea>
+<br>
+         <button type="submit" id="submit">Enviar</button>
+         </form>
+         </main>
+  </body>
+</html>
